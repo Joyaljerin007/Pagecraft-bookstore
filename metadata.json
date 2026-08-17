@@ -1,0 +1,6 @@
+{
+  "name": "PageCraft Bookstore",
+  "description": "Full-featured bookstore management system with catalog browsing, smart search, cart, order tracking, reviews, admin inventory management, author spotlights, AI reading recommendations, and simulated Spring Security & Spring Mail notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
