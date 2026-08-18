@@ -206,7 +206,7 @@ function triggerSpringMail(
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   app.use(express.json());
 
@@ -928,8 +928,8 @@ Return valid JSON.`;
     });
   }
 
- app.listen(3000, "0.0.0.0", () => {
-  console.log("PageCraft Bookstore Server running at http://localhost:3000");
+ app.listen(PORT, "0.0.0.0", () => {
+  console.log(`PageCraft Bookstore Server running on port ${PORT}`);
 });
 }
 
